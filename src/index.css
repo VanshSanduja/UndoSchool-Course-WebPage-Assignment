@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+.hero-title {
+  font-family: "Comic Neue", cursive;
+  font-weight: 700;
+  font-style: normal;
+}
